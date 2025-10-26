@@ -1,0 +1,14 @@
+# NeuTTS-Air TTS Testing Requirements
+# Python >=3.11 required
+
+# Core dependencies for NeuTTS-Air
+# Note: You'll need to clone the neutts-air repo and install from there
+# git clone https://github.com/neuphonic/neutts-air.git
+
+# Audio processing
+soundfile>=0.12.1
+librosa>=0.10.0
+numpy>=1.24.0
+
+# For reference - these would be installed from neutts-air repo
+# The actual dependencies will come from neutts-air/requirements.txt
